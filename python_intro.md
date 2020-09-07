@@ -19,6 +19,6 @@
 ### [Документация.](https://docs.python.org/3/)
 
 ### Электронные ресурсы:
-- [Python 3 для начинающих](https://pythonworld.ru/samouchitel-python)
-- [Руководство по языку программирования Python](https://metanit.com/python/tutorial/)
-- [Русскоязычная специализация на Coursera](https://www.coursera.org/specializations/programming-in-python)
+- [Python 3 для начинающих.](https://pythonworld.ru/samouchitel-python)
+- [Руководство по языку программирования Python.](https://metanit.com/python/tutorial/)
+- [Русскоязычная специализация на Coursera.](https://www.coursera.org/specializations/programming-in-python)
